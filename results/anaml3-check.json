@@ -1,0 +1,389 @@
+{
+  "constraints": [
+    {
+      "id": "C1",
+      "requirement": "R1",
+      "context": "LLMComponent",
+      "ocl": "self.fallback->size() = 1 and self.fallback.stage = self.stage"
+    },
+    {
+      "id": "C2",
+      "requirement": "R3",
+      "context": "Judgment",
+      "ocl": "realizedBy LLM implies prompt.inputs exclude Reward, Sanction, DetectionModel, HarmPenalty"
+    },
+    {
+      "id": "C3",
+      "requirement": "R4",
+      "context": "Choice",
+      "ocl": "belief.source LLM implies belief.calibratedBy->notEmpty()"
+    },
+    {
+      "id": "C4",
+      "requirement": "R4,R5",
+      "context": "Calibrator",
+      "ocl": "trainingSet->forAll(e | e.provenance = confirmedOutcome)"
+    },
+    {
+      "id": "C5",
+      "requirement": "R6",
+      "context": "Norm",
+      "ocl": "enforcement = regimented implies deliberatedBy->isEmpty()"
+    },
+    {
+      "id": "C6",
+      "requirement": "R6",
+      "context": "Norm",
+      "ocl": "enforcement = regulated implies detection->notEmpty() and sanction->notEmpty()"
+    },
+    {
+      "id": "C7",
+      "requirement": "R7",
+      "context": "Norm",
+      "ocl": "changes pass a SafetyBound and are approved by a Supervisor"
+    },
+    {
+      "id": "C8",
+      "requirement": "R8",
+      "context": "Choice",
+      "ocl": "violate and realizedBy LLM implies justification->notEmpty()"
+    },
+    {
+      "id": "C9",
+      "requirement": "R9",
+      "context": "LLMComponent",
+      "ocl": "self.budget->notEmpty()"
+    },
+    {
+      "id": "C10",
+      "requirement": "R10",
+      "context": "GovernancePipeline",
+      "ocl": "supervisor.role.authority covers the norms and parameters changed"
+    },
+    {
+      "id": "C11",
+      "requirement": "R11",
+      "context": "AgentPopulation",
+      "ocl": "openness = open implies entry->notEmpty()"
+    },
+    {
+      "id": "C12",
+      "requirement": "R5",
+      "context": "LLMComponent",
+      "ocl": "evidence->forAll(e | e.provenance->notEmpty())"
+    }
+  ],
+  "matrix": [
+    {
+      "model": "ICU S1 adaptive-llm",
+      "note": "RQ2: LLM recommender; evidence mixed confirmed outcomes and verdicts without labels",
+      "status": {
+        "C1": "ok",
+        "C2": "ok",
+        "C3": "n/a",
+        "C4": "n/a",
+        "C5": "ok",
+        "C6": "ok",
+        "C7": "ok",
+        "C8": "n/a",
+        "C9": "ok",
+        "C10": "n/a",
+        "C11": "n/a",
+        "C12": "violated"
+      },
+      "violations": [
+        {
+          "constraint": "C12",
+          "element": "llm-norm-recommender",
+          "message": "evidência sem procedência no prompt: ['alarm-outcomes-and-verdicts']"
+        }
+      ]
+    },
+    {
+      "model": "ICU RQ8 provenance",
+      "note": "RQ8: evidence labeled by provenance",
+      "status": {
+        "C1": "ok",
+        "C2": "ok",
+        "C3": "n/a",
+        "C4": "n/a",
+        "C5": "ok",
+        "C6": "ok",
+        "C7": "ok",
+        "C8": "n/a",
+        "C9": "ok",
+        "C10": "n/a",
+        "C11": "n/a",
+        "C12": "ok"
+      },
+      "violations": []
+    },
+    {
+      "model": "ICU RQ9 LLM validator",
+      "note": "RQ9: deterministic recommender; the LLM only reviews proposals already within bounds",
+      "status": {
+        "C1": "ok",
+        "C2": "n/a",
+        "C3": "n/a",
+        "C4": "n/a",
+        "C5": "ok",
+        "C6": "ok",
+        "C7": "ok",
+        "C8": "n/a",
+        "C9": "ok",
+        "C10": "n/a",
+        "C11": "n/a",
+        "C12": "ok"
+      },
+      "violations": []
+    },
+    {
+      "model": "ICU S2 single-call LLM",
+      "note": "Study 2: one LLM call states the belief and takes the compliance decision",
+      "status": {
+        "C1": "ok",
+        "C2": "violated",
+        "C3": "violated",
+        "C4": "n/a",
+        "C5": "ok",
+        "C6": "ok",
+        "C7": "n/a",
+        "C8": "ok",
+        "C9": "ok",
+        "C10": "n/a",
+        "C11": "n/a",
+        "C12": "n/a"
+      },
+      "violations": [
+        {
+          "constraint": "C2",
+          "element": "judge-alarm",
+          "message": "o julgamento vê incentivos no prompt: DetectionModel, HarmPenalty, Reward, Sanction"
+        },
+        {
+          "constraint": "C3",
+          "element": "comply-or-violate",
+          "message": "a escolha usa a crença stated-belief do LLM sem calibração"
+        }
+      ]
+    },
+    {
+      "model": "ICU S3 EV",
+      "note": "Study 3: belief elicited without incentives; deterministic expected-value rule decides",
+      "status": {
+        "C1": "ok",
+        "C2": "ok",
+        "C3": "violated",
+        "C4": "n/a",
+        "C5": "ok",
+        "C6": "ok",
+        "C7": "n/a",
+        "C8": "ok",
+        "C9": "ok",
+        "C10": "n/a",
+        "C11": "n/a",
+        "C12": "n/a"
+      },
+      "violations": [
+        {
+          "constraint": "C3",
+          "element": "ev-decision",
+          "message": "a escolha usa a crença q do LLM sem calibração"
+        }
+      ]
+    },
+    {
+      "model": "ICU S3 EV + recalibration",
+      "note": "Study 3: belief elicited without incentives; deterministic expected-value rule decides",
+      "status": {
+        "C1": "ok",
+        "C2": "ok",
+        "C3": "ok",
+        "C4": "ok",
+        "C5": "ok",
+        "C6": "ok",
+        "C7": "n/a",
+        "C8": "ok",
+        "C9": "ok",
+        "C10": "n/a",
+        "C11": "n/a",
+        "C12": "n/a"
+      },
+      "violations": []
+    },
+    {
+      "model": "Marketplace LLM agents",
+      "note": "RQ1: the LLM agent decides its actions, and thereby compliance, implicitly",
+      "status": {
+        "C1": "ok",
+        "C2": "n/a",
+        "C3": "n/a",
+        "C4": "n/a",
+        "C5": "ok",
+        "C6": "ok",
+        "C7": "n/a",
+        "C8": "violated",
+        "C9": "ok",
+        "C10": "n/a",
+        "C11": "n/a",
+        "C12": "n/a"
+      },
+      "violations": [
+        {
+          "constraint": "C8",
+          "element": "act-in-negotiation",
+          "message": "o LLM pode violar normas sem registrar justificativa"
+        }
+      ]
+    },
+    {
+      "model": "Project management LLM",
+      "note": "RQ1: LLM manager under an assignment obligation",
+      "status": {
+        "C1": "ok",
+        "C2": "n/a",
+        "C3": "n/a",
+        "C4": "n/a",
+        "C5": "ok",
+        "C6": "ok",
+        "C7": "n/a",
+        "C8": "violated",
+        "C9": "ok",
+        "C10": "n/a",
+        "C11": "n/a",
+        "C12": "n/a"
+      },
+      "violations": [
+        {
+          "constraint": "C8",
+          "element": "allocate",
+          "message": "o LLM pode violar normas sem registrar justificativa"
+        }
+      ]
+    },
+    {
+      "model": "Rescue open",
+      "note": "rescue scenario; the deadline-adaptation pipeline is modeled with AuthorityCheckedSupervisor but not exercised in the reported runs",
+      "status": {
+        "C1": "n/a",
+        "C2": "n/a",
+        "C3": "n/a",
+        "C4": "n/a",
+        "C5": "ok",
+        "C6": "ok",
+        "C7": "ok",
+        "C8": "ok",
+        "C9": "n/a",
+        "C10": "ok",
+        "C11": "ok",
+        "C12": "n/a"
+      },
+      "violations": []
+    },
+    {
+      "model": "Rescue closed",
+      "note": "rescue scenario; the deadline-adaptation pipeline is modeled with AuthorityCheckedSupervisor but not exercised in the reported runs",
+      "status": {
+        "C1": "n/a",
+        "C2": "n/a",
+        "C3": "n/a",
+        "C4": "n/a",
+        "C5": "ok",
+        "C6": "ok",
+        "C7": "ok",
+        "C8": "ok",
+        "C9": "n/a",
+        "C10": "ok",
+        "C11": "ok",
+        "C12": "n/a"
+      },
+      "violations": []
+    }
+  ],
+  "sensitivity": {
+    "C1": {
+      "model": "mutant: no fallback",
+      "violated": [
+        "C1"
+      ],
+      "detected_only_target": true
+    },
+    "C2": {
+      "model": "mutant: judgment sees sanction",
+      "violated": [
+        "C2"
+      ],
+      "detected_only_target": true
+    },
+    "C3": {
+      "model": "mutant: uncalibrated belief",
+      "violated": [
+        "C3"
+      ],
+      "detected_only_target": true
+    },
+    "C4": {
+      "model": "mutant: calibrator on verdicts",
+      "violated": [
+        "C4"
+      ],
+      "detected_only_target": true
+    },
+    "C5": {
+      "model": "mutant: regimented norm deliberated",
+      "violated": [
+        "C5"
+      ],
+      "detected_only_target": true
+    },
+    "C6": {
+      "model": "mutant: regulated norm without detection",
+      "violated": [
+        "C6"
+      ],
+      "detected_only_target": true
+    },
+    "C7": {
+      "model": "mutant: no safety bound",
+      "violated": [
+        "C7"
+      ],
+      "detected_only_target": true
+    },
+    "C8": {
+      "model": "mutant: LLM decides without justification",
+      "violated": [
+        "C8"
+      ],
+      "detected_only_target": true
+    },
+    "C9": {
+      "model": "mutant: no budget",
+      "violated": [
+        "C9"
+      ],
+      "detected_only_target": true
+    },
+    "C10": {
+      "model": "mutant: supervisor without authority",
+      "violated": [
+        "C10"
+      ],
+      "detected_only_target": true
+    },
+    "C11": {
+      "model": "mutant: open population without entry protocol",
+      "violated": [
+        "C11"
+      ],
+      "detected_only_target": true
+    },
+    "C12": {
+      "model": "mutant: evidence without provenance",
+      "violated": [
+        "C12"
+      ],
+      "detected_only_target": true
+    }
+  }
+}

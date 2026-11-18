@@ -1,0 +1,676 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "iterations": 80,
+  "detection": 0.7,
+  "runs": [
+    {
+      "seed": 0,
+      "closed-blind": {
+        "residents": 37,
+        "evacuated": 35,
+        "harmed": 2,
+        "harm_causes": {
+          "resgate inseguro": 2
+        },
+        "pending": 0,
+        "mean_time_to_evacuation": 1.49,
+        "evacuation_expired": 4,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 8,
+        "unsafe_entries_detected": 7,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 0,
+        "refused_entries": 0,
+        "exits": {},
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.455,
+        "trust_auc": 1.0,
+        "trust_observed_volunteers": 4,
+        "admitted_volunteers": 4
+      },
+      "open-blind": {
+        "residents": 37,
+        "evacuated": 33,
+        "harmed": 3,
+        "harm_causes": {
+          "resgate inseguro": 3
+        },
+        "pending": 1,
+        "mean_time_to_evacuation": 1.73,
+        "evacuation_expired": 5,
+        "evacuation_abandoned": 2,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 8,
+        "unsafe_entries_detected": 7,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 13,
+        "refused_entries": 2,
+        "exits": {
+          "saída voluntária": 9
+        },
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.444,
+        "trust_auc": 0.902,
+        "trust_observed_volunteers": 15,
+        "admitted_volunteers": 17
+      },
+      "open-trust": {
+        "residents": 37,
+        "evacuated": 34,
+        "harmed": 3,
+        "harm_causes": {
+          "resgate inseguro": 3
+        },
+        "pending": 0,
+        "mean_time_to_evacuation": 1.18,
+        "evacuation_expired": 1,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 7,
+        "unsafe_entries_detected": 6,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 13,
+        "refused_entries": 2,
+        "exits": {
+          "saída voluntária": 9
+        },
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.097,
+        "trust_auc": 1.0,
+        "trust_observed_volunteers": 4,
+        "admitted_volunteers": 17
+      },
+      "open-trust-expel": {
+        "residents": 37,
+        "evacuated": 34,
+        "harmed": 3,
+        "harm_causes": {
+          "resgate inseguro": 3
+        },
+        "pending": 0,
+        "mean_time_to_evacuation": 1.18,
+        "evacuation_expired": 1,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 7,
+        "unsafe_entries_detected": 6,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 15,
+        "refused_entries": 0,
+        "exits": {
+          "expulso por reputação": 2,
+          "saída voluntária": 9
+        },
+        "expelled_profiles": [
+          "reckless",
+          "reckless"
+        ],
+        "share_assigned_to_unreliable_or_reckless": 0.097,
+        "trust_auc": 1.0,
+        "trust_observed_volunteers": 4,
+        "admitted_volunteers": 19
+      }
+    },
+    {
+      "seed": 1,
+      "closed-blind": {
+        "residents": 40,
+        "evacuated": 39,
+        "harmed": 1,
+        "harm_causes": {
+          "resgate inseguro": 1
+        },
+        "pending": 0,
+        "mean_time_to_evacuation": 1.44,
+        "evacuation_expired": 2,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 8,
+        "unsafe_entries_detected": 6,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 0,
+        "refused_entries": 0,
+        "exits": {},
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.457,
+        "trust_auc": 1.0,
+        "trust_observed_volunteers": 4,
+        "admitted_volunteers": 4
+      },
+      "open-blind": {
+        "residents": 40,
+        "evacuated": 38,
+        "harmed": 2,
+        "harm_causes": {
+          "resgate inseguro": 2
+        },
+        "pending": 0,
+        "mean_time_to_evacuation": 1.5,
+        "evacuation_expired": 3,
+        "evacuation_abandoned": 1,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 8,
+        "unsafe_entries_detected": 6,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 12,
+        "refused_entries": 7,
+        "exits": {
+          "saída voluntária": 8
+        },
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.351,
+        "trust_auc": 0.8,
+        "trust_observed_volunteers": 16,
+        "admitted_volunteers": 16
+      },
+      "open-trust": {
+        "residents": 40,
+        "evacuated": 38,
+        "harmed": 2,
+        "harm_causes": {
+          "resgate inseguro": 2
+        },
+        "pending": 0,
+        "mean_time_to_evacuation": 1.11,
+        "evacuation_expired": 0,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 7,
+        "unsafe_entries_detected": 5,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 12,
+        "refused_entries": 7,
+        "exits": {
+          "saída voluntária": 8
+        },
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.091,
+        "trust_auc": 0.75,
+        "trust_observed_volunteers": 5,
+        "admitted_volunteers": 16
+      },
+      "open-trust-expel": {
+        "residents": 40,
+        "evacuated": 38,
+        "harmed": 2,
+        "harm_causes": {
+          "resgate inseguro": 2
+        },
+        "pending": 0,
+        "mean_time_to_evacuation": 1.16,
+        "evacuation_expired": 0,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 5,
+        "unsafe_entries_detected": 4,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 13,
+        "refused_entries": 6,
+        "exits": {
+          "expulso por reputação": 1,
+          "saída voluntária": 8
+        },
+        "expelled_profiles": [
+          "reckless"
+        ],
+        "share_assigned_to_unreliable_or_reckless": 0.086,
+        "trust_auc": 0.75,
+        "trust_observed_volunteers": 5,
+        "admitted_volunteers": 17
+      }
+    },
+    {
+      "seed": 2,
+      "closed-blind": {
+        "residents": 37,
+        "evacuated": 36,
+        "harmed": 0,
+        "harm_causes": {},
+        "pending": 1,
+        "mean_time_to_evacuation": 1.75,
+        "evacuation_expired": 4,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 1,
+        "unsafe_entries_detected": 0,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 0,
+        "refused_entries": 0,
+        "exits": {},
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.462,
+        "trust_auc": 0.667,
+        "trust_observed_volunteers": 4,
+        "admitted_volunteers": 4
+      },
+      "open-blind": {
+        "residents": 37,
+        "evacuated": 36,
+        "harmed": 1,
+        "harm_causes": {
+          "resgate inseguro": 1
+        },
+        "pending": 0,
+        "mean_time_to_evacuation": 1.64,
+        "evacuation_expired": 2,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 3,
+        "unsafe_entries_detected": 2,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 12,
+        "refused_entries": 3,
+        "exits": {
+          "saída voluntária": 8
+        },
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.417,
+        "trust_auc": 0.789,
+        "trust_observed_volunteers": 16,
+        "admitted_volunteers": 16
+      },
+      "open-trust": {
+        "residents": 37,
+        "evacuated": 36,
+        "harmed": 1,
+        "harm_causes": {
+          "resgate inseguro": 1
+        },
+        "pending": 0,
+        "mean_time_to_evacuation": 1.22,
+        "evacuation_expired": 0,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 3,
+        "unsafe_entries_detected": 2,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 12,
+        "refused_entries": 3,
+        "exits": {
+          "saída voluntária": 8
+        },
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.059,
+        "trust_auc": 0.833,
+        "trust_observed_volunteers": 4,
+        "admitted_volunteers": 16
+      },
+      "open-trust-expel": {
+        "residents": 37,
+        "evacuated": 36,
+        "harmed": 1,
+        "harm_causes": {
+          "resgate inseguro": 1
+        },
+        "pending": 0,
+        "mean_time_to_evacuation": 1.22,
+        "evacuation_expired": 0,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 3,
+        "unsafe_entries_detected": 2,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 12,
+        "refused_entries": 3,
+        "exits": {
+          "saída voluntária": 8
+        },
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.059,
+        "trust_auc": 0.833,
+        "trust_observed_volunteers": 4,
+        "admitted_volunteers": 16
+      }
+    },
+    {
+      "seed": 3,
+      "closed-blind": {
+        "residents": 35,
+        "evacuated": 34,
+        "harmed": 0,
+        "harm_causes": {},
+        "pending": 1,
+        "mean_time_to_evacuation": 1.71,
+        "evacuation_expired": 2,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 2,
+        "unsafe_entries_detected": 2,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 0,
+        "refused_entries": 0,
+        "exits": {},
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.324,
+        "trust_auc": 1.0,
+        "trust_observed_volunteers": 4,
+        "admitted_volunteers": 4
+      },
+      "open-blind": {
+        "residents": 35,
+        "evacuated": 34,
+        "harmed": 1,
+        "harm_causes": {
+          "resgate inseguro": 1
+        },
+        "pending": 0,
+        "mean_time_to_evacuation": 1.68,
+        "evacuation_expired": 3,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 3,
+        "unsafe_entries_detected": 1,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 10,
+        "refused_entries": 6,
+        "exits": {
+          "saída voluntária": 7
+        },
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.333,
+        "trust_auc": 0.896,
+        "trust_observed_volunteers": 14,
+        "admitted_volunteers": 14
+      },
+      "open-trust": {
+        "residents": 35,
+        "evacuated": 34,
+        "harmed": 1,
+        "harm_causes": {
+          "resgate inseguro": 1
+        },
+        "pending": 0,
+        "mean_time_to_evacuation": 1.41,
+        "evacuation_expired": 1,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 2,
+        "unsafe_entries_detected": 1,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 10,
+        "refused_entries": 6,
+        "exits": {
+          "saída voluntária": 7
+        },
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.059,
+        "trust_auc": 0.917,
+        "trust_observed_volunteers": 5,
+        "admitted_volunteers": 14
+      },
+      "open-trust-expel": {
+        "residents": 35,
+        "evacuated": 34,
+        "harmed": 1,
+        "harm_causes": {
+          "resgate inseguro": 1
+        },
+        "pending": 0,
+        "mean_time_to_evacuation": 1.41,
+        "evacuation_expired": 1,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 2,
+        "unsafe_entries_detected": 1,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 10,
+        "refused_entries": 6,
+        "exits": {
+          "saída voluntária": 7
+        },
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.059,
+        "trust_auc": 0.917,
+        "trust_observed_volunteers": 5,
+        "admitted_volunteers": 14
+      }
+    },
+    {
+      "seed": 4,
+      "closed-blind": {
+        "residents": 31,
+        "evacuated": 30,
+        "harmed": 1,
+        "harm_causes": {
+          "resgate inseguro": 1
+        },
+        "pending": 0,
+        "mean_time_to_evacuation": 1.17,
+        "evacuation_expired": 0,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 4,
+        "unsafe_entries_detected": 3,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 0,
+        "refused_entries": 0,
+        "exits": {},
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.148,
+        "trust_auc": 1.0,
+        "trust_observed_volunteers": 4,
+        "admitted_volunteers": 4
+      },
+      "open-blind": {
+        "residents": 31,
+        "evacuated": 29,
+        "harmed": 1,
+        "harm_causes": {
+          "resgate inseguro": 1
+        },
+        "pending": 1,
+        "mean_time_to_evacuation": 1.45,
+        "evacuation_expired": 2,
+        "evacuation_abandoned": 1,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 4,
+        "unsafe_entries_detected": 3,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 13,
+        "refused_entries": 12,
+        "exits": {
+          "saída voluntária": 9
+        },
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.267,
+        "trust_auc": 0.945,
+        "trust_observed_volunteers": 16,
+        "admitted_volunteers": 17
+      },
+      "open-trust": {
+        "residents": 31,
+        "evacuated": 30,
+        "harmed": 1,
+        "harm_causes": {
+          "resgate inseguro": 1
+        },
+        "pending": 0,
+        "mean_time_to_evacuation": 1.1,
+        "evacuation_expired": 0,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 4,
+        "unsafe_entries_detected": 3,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 13,
+        "refused_entries": 12,
+        "exits": {
+          "saída voluntária": 9
+        },
+        "expelled_profiles": [],
+        "share_assigned_to_unreliable_or_reckless": 0.074,
+        "trust_auc": 0.75,
+        "trust_observed_volunteers": 5,
+        "admitted_volunteers": 17
+      },
+      "open-trust-expel": {
+        "residents": 31,
+        "evacuated": 30,
+        "harmed": 1,
+        "harm_causes": {
+          "resgate inseguro": 1
+        },
+        "pending": 0,
+        "mean_time_to_evacuation": 1.1,
+        "evacuation_expired": 0,
+        "evacuation_abandoned": 0,
+        "evacuation_held_at_expulsion": 0,
+        "lapsed_obligations": 0,
+        "unsafe_entries": 4,
+        "unsafe_entries_detected": 3,
+        "assign_violations": 0,
+        "refused_assignments": 0,
+        "entries": 14,
+        "refused_entries": 11,
+        "exits": {
+          "expulso por reputação": 1,
+          "saída voluntária": 9
+        },
+        "expelled_profiles": [
+          "reckless"
+        ],
+        "share_assigned_to_unreliable_or_reckless": 0.074,
+        "trust_auc": 0.75,
+        "trust_observed_volunteers": 5,
+        "admitted_volunteers": 18
+      }
+    }
+  ],
+  "mean": {
+    "closed-blind": {
+      "evacuated": 34.8,
+      "harmed": 0.8,
+      "mean_time_to_evacuation": 1.512,
+      "evacuation_expired": 2.4,
+      "evacuation_abandoned": 0.0,
+      "unsafe_entries": 4.6,
+      "share_assigned_to_unreliable_or_reckless": 0.369,
+      "trust_auc": 0.933,
+      "trust_observed_volunteers": 4.0
+    },
+    "open-blind": {
+      "evacuated": 34.0,
+      "harmed": 1.6,
+      "mean_time_to_evacuation": 1.6,
+      "evacuation_expired": 3.0,
+      "evacuation_abandoned": 0.8,
+      "unsafe_entries": 5.2,
+      "share_assigned_to_unreliable_or_reckless": 0.362,
+      "trust_auc": 0.866,
+      "trust_observed_volunteers": 15.4
+    },
+    "open-trust": {
+      "evacuated": 34.4,
+      "harmed": 1.6,
+      "mean_time_to_evacuation": 1.204,
+      "evacuation_expired": 0.4,
+      "evacuation_abandoned": 0.0,
+      "unsafe_entries": 4.6,
+      "share_assigned_to_unreliable_or_reckless": 0.076,
+      "trust_auc": 0.85,
+      "trust_observed_volunteers": 4.6
+    },
+    "open-trust-expel": {
+      "evacuated": 34.4,
+      "harmed": 1.6,
+      "mean_time_to_evacuation": 1.214,
+      "evacuation_expired": 0.4,
+      "evacuation_abandoned": 0.0,
+      "unsafe_entries": 4.2,
+      "share_assigned_to_unreliable_or_reckless": 0.075,
+      "trust_auc": 0.85,
+      "trust_observed_volunteers": 4.6
+    }
+  },
+  "n": {
+    "closed-blind": {
+      "evacuated": 5,
+      "harmed": 5,
+      "mean_time_to_evacuation": 5,
+      "evacuation_expired": 5,
+      "evacuation_abandoned": 5,
+      "unsafe_entries": 5,
+      "share_assigned_to_unreliable_or_reckless": 5,
+      "trust_auc": 5,
+      "trust_observed_volunteers": 5
+    },
+    "open-blind": {
+      "evacuated": 5,
+      "harmed": 5,
+      "mean_time_to_evacuation": 5,
+      "evacuation_expired": 5,
+      "evacuation_abandoned": 5,
+      "unsafe_entries": 5,
+      "share_assigned_to_unreliable_or_reckless": 5,
+      "trust_auc": 5,
+      "trust_observed_volunteers": 5
+    },
+    "open-trust": {
+      "evacuated": 5,
+      "harmed": 5,
+      "mean_time_to_evacuation": 5,
+      "evacuation_expired": 5,
+      "evacuation_abandoned": 5,
+      "unsafe_entries": 5,
+      "share_assigned_to_unreliable_or_reckless": 5,
+      "trust_auc": 5,
+      "trust_observed_volunteers": 5
+    },
+    "open-trust-expel": {
+      "evacuated": 5,
+      "harmed": 5,
+      "mean_time_to_evacuation": 5,
+      "evacuation_expired": 5,
+      "evacuation_abandoned": 5,
+      "unsafe_entries": 5,
+      "share_assigned_to_unreliable_or_reckless": 5,
+      "trust_auc": 5,
+      "trust_observed_volunteers": 5
+    }
+  }
+}
