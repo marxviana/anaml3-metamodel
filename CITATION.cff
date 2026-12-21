@@ -39,4 +39,4 @@ identifiers:
     description: "Concept DOI (all versions)"
   - type: doi
     value: 10.5281/zenodo.25501361
-    description: "Version 1.0.0 (submitted with the article)"
+    description: "Version 1.0.0 (used in the article)"

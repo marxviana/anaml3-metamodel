@@ -5,7 +5,7 @@
 Executable metamodel and implementation for the article
 
 > M. Viana, E. Cirilo, P. Alencar, D. Cowan and C. Lucena,
-> **"ANA-ML 3.0: An Evidence-Driven Metamodel for Adaptive Normative Multi-Agent Systems with Large Language Models, Institutions and Open Populations"** (submitted).
+> **"ANA-ML 3.0: An Evidence-Driven Metamodel for Adaptive Normative Multi-Agent Systems with Large Language Models, Institutions and Open Populations"** (in preparation).
 
 ANA-ML 3.0 extends the ANA metamodel for adaptive normative agents with six packages: Cognitive, Epistemic, Enforcement, Norm Governance, Institutional and Open Population. It adds 35 metaclasses and twelve well-formedness constraints (C1–C12). This repository contains:
 
