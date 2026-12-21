@@ -46,3 +46,7 @@ Expected output of `anaml3-check`:
 | Open Population | `org/population.py`, `org/trust.py`, `scenarios/rescue.py` |
 
 All paths are under `src/llm_mas/`.
+
+## License and citation
+
+Source code (`src/`, `analysis/`, `tests/`) is released under the [MIT License](LICENSE). Results (`results/`) are released under [CC BY 4.0](LICENSE-DATA). To cite this repository, use the metadata in [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).

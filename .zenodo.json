@@ -1,0 +1,43 @@
+{
+  "title": "anaml3-metamodel: executable metamodel and implementation for \"ANA-ML 3.0: An Evidence-Driven Metamodel for Adaptive Normative Multi-Agent Systems with Large Language Models, Institutions and Open Populations\"",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Viana, Marx",
+      "affiliation": "Pontifical Catholic University of Rio de Janeiro",
+      "orcid": "0000-0001-9838-5495"
+    },
+    {
+      "name": "Cirilo, Elder",
+      "affiliation": "Federal University of São João del Rei"
+    },
+    {
+      "name": "Alencar, Paulo",
+      "affiliation": "University of Waterloo"
+    },
+    {
+      "name": "Cowan, Donald",
+      "affiliation": "University of Waterloo"
+    },
+    {
+      "name": "Lucena, Carlos",
+      "affiliation": "Pontifical Catholic University of Rio de Janeiro"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "description": "Executable metamodel and implementation for the article \"ANA-ML 3.0: An Evidence-Driven Metamodel for Adaptive Normative Multi-Agent Systems with Large Language Models, Institutions and Open Populations\" (submitted). ANA-ML 3.0 extends the ANA metamodel for adaptive normative agents with six packages (Cognitive, Epistemic, Enforcement, Norm Governance, Institutional and Open Population), 35 metaclasses and twelve well-formedness constraints (C1-C12). The repository contains the executable form of the metamodel with the constraints as checks, the ten design models and twelve seeded defects (mutants) evaluated in the article, the Institutional and Open Population packages (roles with missions and authority, entry and exit protocols, reputation and trust), a rescue scenario with volunteers who enter and leave, and the llm-mas platform they build on. Nothing in the repository calls an LLM; all results are deterministic. Source code is licensed under MIT; data in results/ under CC BY 4.0 (see LICENSE-DATA).",
+  "keywords": [
+    "metamodel",
+    "normative multi-agent systems",
+    "large language models",
+    "model-driven engineering",
+    "OCL",
+    "well-formedness constraints",
+    "institutions",
+    "open populations",
+    "trust and reputation"
+  ],
+  "version": "1.0.0",
+  "language": "eng"
+}
