@@ -4,6 +4,7 @@ title: "anaml3-metamodel: executable metamodel and implementation for 'ANA-ML 3.
 version: 1.0.0
 date-released: 2026-12-21
 license: MIT
+doi: 10.5281/zenodo.25501360
 repository-code: "https://github.com/marxviana/anaml3-metamodel"
 type: software
 authors:
@@ -32,3 +33,10 @@ keywords:
   - institutions
   - open populations
   - trust
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25501360
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.25501361
+    description: "Version 1.0.0 (submitted with the article)"

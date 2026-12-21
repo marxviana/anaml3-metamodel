@@ -1,5 +1,7 @@
 # anaml3-metamodel
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25501360.svg)](https://doi.org/10.5281/zenodo.25501360)
+
 Executable metamodel and implementation for the article
 
 > M. Viana, E. Cirilo, P. Alencar, D. Cowan and C. Lucena,
@@ -49,4 +51,4 @@ All paths are under `src/llm_mas/`.
 
 ## License and citation
 
-Source code (`src/`, `analysis/`, `tests/`) is released under the [MIT License](LICENSE). Results (`results/`) are released under [CC BY 4.0](LICENSE-DATA). To cite this repository, use the metadata in [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
+Source code (`src/`, `analysis/`, `tests/`) is released under the [MIT License](LICENSE). Results (`results/`) are released under [CC BY 4.0](LICENSE-DATA). The repository is archived on Zenodo: DOI [10.5281/zenodo.25501360](https://doi.org/10.5281/zenodo.25501360) (all versions; version 1.0.0 is [10.5281/zenodo.25501361](https://doi.org/10.5281/zenodo.25501361)). To cite it, use the metadata in [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
